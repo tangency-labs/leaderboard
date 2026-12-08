@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-08",
+ "total": 0,
+ "ranking": [],
+ "maintainers": [
+  {
+   "login": "bherbruck",
+   "avatar": "https://github.com/bherbruck.png",
+   "count": 0,
+   "url": "https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr%20is%3Amerged%20author%3Abherbruck%20merged%3A2026-12-08T05%3A00%3A00Z..2026-12-09T04%3A59%3A59Z"
+  },
+  {
+   "login": "jyviko",
+   "avatar": "https://github.com/jyviko.png",
+   "count": 0,
+   "url": "https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr%20is%3Amerged%20author%3Ajyviko%20merged%3A2026-12-08T05%3A00%3A00Z..2026-12-09T04%3A59%3A59Z"
+  }
+ ],
+ "final": false,
+ "generatedAt": "2026-12-08T05:17:00.143Z"
+}
