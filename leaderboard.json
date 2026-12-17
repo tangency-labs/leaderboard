@@ -1,18 +1,18 @@
 {
  "date": "2026-12-16",
- "total": 52,
+ "total": 57,
  "ranking": [
+  {
+   "login": "raykholo",
+   "avatar": "https://avatars.githubusercontent.com/u/7330584?v=4",
+   "count": 8,
+   "url": "https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr%20is%3Amerged%20author%3Araykholo%20merged%3A2026-12-16T05%3A00%3A00Z..2026-12-17T04%3A59%3A59Z"
+  },
   {
    "login": "MarkusReichart",
    "avatar": "https://avatars.githubusercontent.com/u/52602624?v=4",
    "count": 7,
    "url": "https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr%20is%3Amerged%20author%3AMarkusReichart%20merged%3A2026-12-16T05%3A00%3A00Z..2026-12-17T04%3A59%3A59Z"
-  },
-  {
-   "login": "raykholo",
-   "avatar": "https://avatars.githubusercontent.com/u/7330584?v=4",
-   "count": 7,
-   "url": "https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr%20is%3Amerged%20author%3Araykholo%20merged%3A2026-12-16T05%3A00%3A00Z..2026-12-17T04%3A59%3A59Z"
   },
   {
    "login": "phobicdotno",
@@ -79,7 +79,7 @@
   {
    "login": "bherbruck",
    "avatar": "https://avatars.githubusercontent.com/u/5258126?v=4",
-   "count": 27,
+   "count": 31,
    "url": "https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr%20is%3Amerged%20author%3Abherbruck%20merged%3A2026-12-16T05%3A00%3A00Z..2026-12-17T04%3A59%3A59Z"
   },
   {
@@ -90,5 +90,5 @@
   }
  ],
  "final": false,
- "generatedAt": "2026-12-16T22:46:52.372Z"
+ "generatedAt": "2026-12-17T02:58:12.795Z"
 }
